@@ -266,6 +266,4 @@ green-map/
   
   <br>
   
-  
-  
 </div>
